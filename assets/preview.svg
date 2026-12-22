@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="622" viewBox="0 0 1120 622" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<title>四款微信读书纸色与正文颜色示意</title>
+<g transform="translate(0 0)" fill="#252525">
+  <rect width="554" height="305" rx="16" fill="#F6F0E4"/>
+  <text x="35" y="49" font-size="19" font-weight="600">01　暖纸色</text>
+  <path d="M35 72H519" stroke="#252525" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #F6F0E4　 /　 INK  #252525</text>
+</g>
+<g transform="translate(566 0)" fill="#332C26">
+  <rect width="554" height="305" rx="16" fill="#F7E8D5"/>
+  <text x="35" y="49" font-size="19" font-weight="600">02　杏仁纸</text>
+  <path d="M35 72H519" stroke="#332C26" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #F7E8D5　 /　 INK  #332C26</text>
+</g>
+<g transform="translate(0 317)" fill="#24352C">
+  <rect width="554" height="305" rx="16" fill="#E2EFE2"/>
+  <text x="35" y="49" font-size="19" font-weight="600">03　淡豆沙绿</text>
+  <path d="M35 72H519" stroke="#24352C" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #E2EFE2　 /　 INK  #24352C</text>
+</g>
+<g transform="translate(566 317)" fill="#4C4F69">
+  <rect width="554" height="305" rx="16" fill="#EFF1F5"/>
+  <text x="35" y="49" font-size="19" font-weight="600">04　雾蓝灰 · Latte</text>
+  <path d="M35 72H519" stroke="#4C4F69" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #EFF1F5　 /　 INK  #4C4F69</text>
+</g>
+</svg>
