@@ -1,14 +1,23 @@
 # 微信读书纸色 · WeRead for Stylus
 
-在 Zen Browser 里给微信读书网页版换一张「纸」。14 款独立的 [Stylus 用户样式](https://github.com/openstyles/stylus/wiki/UserCSS)统一正文、页边、顶栏和浮动按钮的底色，字体、字重、字号、行距和阅读宽度继续由微信读书控制。无需安装脚本管理器，也无需修改 Zen 配置文件。
+在 Zen Browser 里给微信读书网页版换一张「纸」。用一个 [Stylus 用户样式](https://github.com/openstyles/stylus/wiki/UserCSS)切换 14 款配色，统一正文、页边、顶栏和浮动按钮的底色，字体、字重、字号、行距和阅读宽度继续由微信读书控制。无需安装脚本管理器，也无需修改 Zen 配置文件。
+
+## 一次安装，切换 14 款配色
+
+1. 在 Zen 添加 [Stylus 扩展](https://addons.mozilla.org/firefox/addon/styl-us/)，然后点击 **[安装微信读书｜纸色合集](https://raw.githubusercontent.com/adonisly/weread-stylus/main/weread.user.css)**，在 Stylus 中确认安装。
+2. 已装单款的用户请先取消勾选旧样式，保留文件即可。合集默认使用 **OKLCH · 奶油黄**。
+3. 在[微信读书](https://weread.qq.com/)打开一本书，切到浅色模式。点击 Stylus 扩展图标，在「微信读书｜纸色合集」旁打开配置，在 **阅读配色** 下拉菜单选一款并保存。也可在 Stylus 管理页打开该样式的配置。
+4. 纸色和字色一起切换。同一浏览器配置中的微信读书浅色阅读页共享这个选择。下拉菜单在 Stylus 内，书页上不会出现额外按钮。
+
+[合集源码](weread.user.css) · [Stylus 配置说明](https://github.com/openstyles/stylus/wiki/UserCSS)
 
 ![左上暖纸色，右上杏仁纸，左下淡豆沙绿，右下雾蓝灰](assets/preview.svg)
 
 *上图为同一段示例文字的配色示意，使用样式文件中的背景和正文色值。实际字形取决于系统字体和微信读书的渲染方式。*
 
-## 选一款安装
+## 预览与单款安装（可选）
 
-先在 **Zen** 中安装 [Stylus（Firefox 扩展商店）](https://addons.mozilla.org/firefox/addon/styl-us/)，再用同一个浏览器点击下面的安装链接。想比较多款时，可以逐个安装，每次只启用一款。
+装好合集后无需再装单款。如果只想固定使用一种纸色，可单独安装下表中的样式。
 
 | 安装 | 纸色 / 字色 | 视觉特点 | 源码 |
 | --- | --- | --- | --- |
@@ -43,7 +52,7 @@
 | [莫兰迪 · 燕麦](https://raw.githubusercontent.com/adonisly/weread-stylus/main/styles/morandi-oat.user.css) | `#E9E4D9` / `#35312C` | 柔和的中性米灰。 | [CSS](styles/morandi-oat.user.css) |
 | [莫兰迪 · 雾青](https://raw.githubusercontent.com/adonisly/weread-stylus/main/styles/morandi-mist.user.css) | `#DCE7E7` / `#273437` | 冷调青灰，深青字。 | [CSS](styles/morandi-mist.user.css) |
 
-## 从零开始复现
+## 单款安装步骤
 
 1. 打开上面的扩展商店链接，添加 **Stylus**，按 Zen 的提示确认。可在地址栏输入 `about:addons`，在扩展列表中确认 Stylus 已启用。
 2. 在表格第一列点击主题名。Stylus 打开安装页后，核对名称「微信读书｜…」和域名 `weread.qq.com`，点击 **Install style / 安装样式**。已有同名版本时按提示更新。
@@ -55,7 +64,7 @@
 
 ## 安装链接只显示代码时
 
-先确认链接是在装有 Stylus 的 Zen 中打开的。也可以在 Stylus 的管理页手动创建普通样式。
+先确认链接是在装有 Stylus 的 Zen 中打开的。合集需要保留完整 UserCSS 元数据和预处理器，不能只复制正文规则。以下手动方法仅适用于单款。
 
 1. 点击表格的 **CSS** 链接打开源码。复制 `@-moz-document domain("weread.qq.com") {` 之后、最后一个右花括号之前的两组 CSS 规则，保留两组规则各自的花括号。
 2. 打开 Stylus → **Manage / 管理** → **＋**，使用普通样式编辑器，填写样式名。
@@ -72,6 +81,8 @@
 | 想恢复原样 | 在当前书页的 Stylus 菜单取消勾选所有微信读书样式。要移除某款，在管理页找到对应名称再删除。 |
 
 ## 自定义与维护
+
+维护合集时，修改 `styles/` 内的单款色值，在仓库根目录执行 `uv run build.py` 重新生成合集。发布更新时递增脚本中的合集版本号，保留文件名以保持菜单选项标识稳定。
 
 以 [暖纸色源码](styles/warm-paper.user.css) 为例，`background-color` 控制纸色，`color` 控制正文。要保留自己的改色，建议按上面的手动方法另存，避免后续更新覆盖个人修改。若网站改版，优先检查浅色模式标记 `.wr_whiteTheme`、正文外层和顶栏的类名。
 

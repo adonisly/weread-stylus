@@ -1,0 +1,57 @@
+/* ==UserStyle==
+@name           微信读书｜纸色合集
+@namespace      github.com/adonisly/weread-stylus
+@version        1.0.0
+@description    在 Stylus 的「阅读配色」菜单切换微信读书浅色阅读页的纸色和字色
+@author         adonisly
+@homepageURL    https://github.com/adonisly/weread-stylus
+@updateURL      https://raw.githubusercontent.com/adonisly/weread-stylus/main/weread.user.css
+@license        MIT
+@preprocessor   uso
+@var select palette "阅读配色" {
+  "oklch_cream:OKLCH · 奶油黄*": "--wr-base: #F9F2D7; --wr-ink: #332F23; --wr-wide: oklch(96% 0.036 95);",
+  "oklch_amber:OKLCH · 琥珀纸": "--wr-base: #F4DDC1; --wr-ink: #362D23; --wr-wide: oklch(91% 0.045 73);",
+  "oklch_lavender:OKLCH · 雾藤紫": "--wr-base: #E6EAFC; --wr-ink: #303141; --wr-wide: oklch(94% 0.025 277);",
+  "oklch_peach:OKLCH · 蜜桃绢": "--wr-base: #FFE5DC; --wr-ink: #392D2B; --wr-wide: oklch(94% 0.033 40);",
+  "almond:杏仁纸": "--wr-base: #F7E8D5; --wr-ink: #332C26;",
+  "latte:雾蓝灰 · Latte": "--wr-base: #EFF1F5; --wr-ink: #4C4F69;",
+  "sage:淡豆沙绿": "--wr-base: #E2EFE2; --wr-ink: #24352C;",
+  "warm_paper:暖纸色": "--wr-base: #F6F0E4; --wr-ink: #252525;",
+  "morandi_clay:莫兰迪 · 陶粉": "--wr-base: #EBD6CB; --wr-ink: #392D29;",
+  "morandi_milk_tea:莫兰迪 · 奶茶驼": "--wr-base: #E2D6C5; --wr-ink: #342D27;",
+  "morandi_mist:莫兰迪 · 雾青": "--wr-base: #DCE7E7; --wr-ink: #273437;",
+  "morandi_oat:莫兰迪 · 燕麦": "--wr-base: #E9E4D9; --wr-ink: #35312C;",
+  "morandi_rose:莫兰迪 · 灰玫瑰": "--wr-base: #EEE1DF; --wr-ink: #392D31;",
+  "morandi_straw:莫兰迪 · 麦秆黄": "--wr-base: #EAE3C9; --wr-ink: #333026;"
+}
+==/UserStyle== */
+
+@-moz-document domain("weread.qq.com") {
+  .wr_whiteTheme {
+    /*[[palette]]*/
+    --wr-paper: var(--wr-base);
+  }
+
+  @supports (color: oklch(90% 0.02 95)) {
+    .wr_whiteTheme {
+      --wr-paper: var(--wr-wide, var(--wr-base));
+    }
+  }
+
+  /* Include the page gutters, fixed header and floating controls. */
+  body.wr_whiteTheme:has(.readerContent),
+  .wr_whiteTheme .readerContent,
+  .wr_whiteTheme .readerContent .app_content,
+  .wr_whiteTheme .readerChapterContent,
+  .wr_whiteTheme .readerTopBar,
+  .wr_whiteTheme .readerControls_item,
+  .wr_whiteTheme .readerControls_fontSize {
+    background-color: var(--wr-paper) !important;
+  }
+
+  /* Keep WeRead's typography and layout. */
+  .wr_whiteTheme .readerChapterContent,
+  .wr_whiteTheme .readerChapterContent :is(p, span, div) {
+    color: var(--wr-ink) !important;
+  }
+}
