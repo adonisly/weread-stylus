@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="939" viewBox="0 0 1120 939" font-family="PingFang SC, Microsoft YaHei, sans-serif">
+<title>莫兰迪 纸色与正文示意</title>
+<g transform="translate(0 0)" fill="#392D29">
+  <rect width="554" height="305" rx="16" fill="#EBD6CB"/>
+  <text x="35" y="49" font-size="19" font-weight="600">01　莫兰迪 · 陶粉</text>
+  <path d="M35 72H519" stroke="#392D29" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #EBD6CB　 /　 INK  #392D29</text>
+</g>
+<g transform="translate(566 0)" fill="#342D27">
+  <rect width="554" height="305" rx="16" fill="#E2D6C5"/>
+  <text x="35" y="49" font-size="19" font-weight="600">02　莫兰迪 · 奶茶驼</text>
+  <path d="M35 72H519" stroke="#342D27" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #E2D6C5　 /　 INK  #342D27</text>
+</g>
+<g transform="translate(0 317)" fill="#333026">
+  <rect width="554" height="305" rx="16" fill="#EAE3C9"/>
+  <text x="35" y="49" font-size="19" font-weight="600">03　莫兰迪 · 麦秆黄</text>
+  <path d="M35 72H519" stroke="#333026" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #EAE3C9　 /　 INK  #333026</text>
+</g>
+<g transform="translate(566 317)" fill="#392D31">
+  <rect width="554" height="305" rx="16" fill="#EEE1DF"/>
+  <text x="35" y="49" font-size="19" font-weight="600">04　莫兰迪 · 灰玫瑰</text>
+  <path d="M35 72H519" stroke="#392D31" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #EEE1DF　 /　 INK  #392D31</text>
+</g>
+<g transform="translate(0 634)" fill="#35312C">
+  <rect width="554" height="305" rx="16" fill="#E9E4D9"/>
+  <text x="35" y="49" font-size="19" font-weight="600">05　莫兰迪 · 燕麦</text>
+  <path d="M35 72H519" stroke="#35312C" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #E9E4D9　 /　 INK  #35312C</text>
+</g>
+<g transform="translate(566 634)" fill="#273437">
+  <rect width="554" height="305" rx="16" fill="#DCE7E7"/>
+  <text x="35" y="49" font-size="19" font-weight="600">06　莫兰迪 · 雾青</text>
+  <path d="M35 72H519" stroke="#273437" opacity=".18"/>
+  <text x="35" y="124" font-size="29">雨后的书店</text>
+  <text x="35" y="171" font-size="21">雨停了，店门口的伞还在滴水。我在窗边</text>
+  <text x="35" y="208" font-size="21">翻开书，读到昨天折过角的那一页。</text>
+  <text x="35" y="269" font-family="monospace" font-size="16">PAPER  #DCE7E7　 /　 INK  #273437</text>
+</g>
+</svg>

@@ -1,0 +1,30 @@
+/* ==UserStyle==
+@name           微信读书｜OKLCH · 蜜桃绢
+@namespace      github.com/adonisly/weread-stylus
+@version        1.0.0
+@description    微信读书网页版浅色阅读页 · OKLCH · 蜜桃绢
+@author         adonisly
+@homepageURL    https://github.com/adonisly/weread-stylus
+@updateURL      https://raw.githubusercontent.com/adonisly/weread-stylus/main/styles/oklch-peach.user.css
+@license        MIT
+==/UserStyle== */
+
+@-moz-document domain("weread.qq.com") {
+  /* Include the page gutters, fixed header and floating controls. */
+  body.wr_whiteTheme:has(.readerContent),
+  .wr_whiteTheme .readerContent,
+  .wr_whiteTheme .readerContent .app_content,
+  .wr_whiteTheme .readerChapterContent,
+  .wr_whiteTheme .readerTopBar,
+  .wr_whiteTheme .readerControls_item,
+  .wr_whiteTheme .readerControls_fontSize {
+    background-color: #FFE5DC !important;
+    background-color: oklch(94% 0.033 40) !important;
+  }
+
+  /* Keep WeRead's typography and layout. */
+  .wr_whiteTheme .readerChapterContent,
+  .wr_whiteTheme .readerChapterContent :is(p, span, div) {
+    color: #392D2B !important;
+  }
+}
