@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           微信读书｜淡豆沙绿
 @namespace      github.com/adonisly/weread-stylus
-@version        1.0.0
+@version        1.0.1
 @description    微信读书网页版浅色阅读页 · 淡豆沙绿
 @author         adonisly
 @homepageURL    https://github.com/adonisly/weread-stylus
@@ -23,7 +23,7 @@
 
   /* Keep WeRead's typography and layout. */
   .wr_whiteTheme .readerChapterContent,
-  .wr_whiteTheme .readerChapterContent :is(p, span, div) {
+  .wr_whiteTheme .readerChapterContent :is(p, span, div):not(button *, [role="button"], [role="button"] *) {
     color: #24352C !important;
   }
 }

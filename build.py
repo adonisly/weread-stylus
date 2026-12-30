@@ -43,7 +43,7 @@ rules = rules.replace("  /* Include", """  .wr_whiteTheme {
 metadata = """/* ==UserStyle==
 @name           微信读书｜纸色合集
 @namespace      github.com/adonisly/weread-stylus
-@version        1.0.0
+@version        1.0.1
 @description    在 Stylus 的「阅读配色」菜单切换微信读书浅色阅读页的纸色和字色
 @author         adonisly
 @homepageURL    https://github.com/adonisly/weread-stylus
